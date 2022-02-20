@@ -1,1 +1,1 @@
-this is the folder that collects most of my published writing. 
+this is the folder for my published writing to date (always updating). 

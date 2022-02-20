@@ -1,3 +1,10 @@
-this is the folder for my published writing to date (always updating). 
-[Dong, Nhuan H. 2021. Phuong M. Do profile. ArtsEquator.pdf](https://github.com/nhuandong/nhuandong.github.io/files/8104855/Dong.Nhuan.H.2021.Phuong.M.Do.profile.ArtsEquator.pdf)
+this is an *up-to-date* compilation of my published writing in chronological order.
 
+2022
+
+
+2021
+
+2020
+
+2019

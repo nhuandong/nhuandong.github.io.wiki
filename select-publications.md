@@ -2,9 +2,8 @@ this is an *up-to-date* compilation of my published writing in chronological ord
 
 # 2022
 
+# 2021
 
-2021
+# 2020
 
-2020
-
-2019
+# 2019

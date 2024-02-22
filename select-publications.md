@@ -1,5 +1,8 @@
 this is an *up-to-date* compilation of all published writings in chronological order.
 
+# 2022
+## Dong, Nhuan H. 2022. "A Confusing Hot Pot of Gender Equality: A Review of _Jasmin_." Canada: Femme Art Review, Issue 2.
+
 # 2021
 ## Dong, Nhuan H. 2021. "Phuong M. Do: The Puzzle of Photography, or What Fits and What Does Not." Singapore: ArtsEquator.
 [.pdf](https://github.com/nhuandong/nhuandong.github.io/files/8104893/pdf.pdf);
